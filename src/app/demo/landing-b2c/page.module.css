@@ -1,0 +1,256 @@
+.page {
+  --bg: #f8f4eb;
+  --surface: #fffdf8;
+  --text: #2b2b2b;
+  --muted: #5d675f;
+  --line: #d6cec3;
+  --accent: #7d9b76;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 8% 0%, #e8efe2 0%, transparent 34%),
+    linear-gradient(155deg, #fbf7ef 0%, #f2ede4 100%);
+  color: var(--text);
+  font-family: var(--font-body), sans-serif;
+  overflow: hidden;
+}
+
+.hero {
+  min-height: 100vh;
+  width: min(1360px, calc(100% - 2rem));
+  margin: 0 auto;
+  padding: 1rem 0;
+  display: grid;
+  grid-template-rows: auto 1fr;
+}
+
+.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 0.8rem;
+}
+
+.brand {
+  margin: 0;
+  font-family: var(--font-head), serif;
+  font-size: clamp(1.2rem, 2.4vw, 1.8rem);
+  letter-spacing: 0.04em;
+}
+
+.backTop {
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 0.5rem 0.85rem;
+  font-size: 0.8rem;
+  background: color-mix(in srgb, white, transparent 22%);
+}
+
+.heroGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  align-items: stretch;
+}
+
+.heroCopy,
+.heroVisual,
+.panel,
+.formBox,
+.footer {
+  border: 1px solid var(--line);
+  border-radius: 32px;
+  background: var(--surface);
+}
+
+.heroCopy {
+  padding: clamp(1rem, 2.3vw, 2rem);
+  position: relative;
+  overflow: hidden;
+  display: grid;
+  align-content: center;
+}
+
+.heroCopy::after {
+  content: "";
+  position: absolute;
+  left: -120px;
+  bottom: -140px;
+  width: 360px;
+  height: 360px;
+  border-radius: 40%;
+  background: color-mix(in srgb, var(--accent), white 70%);
+  filter: blur(20px);
+}
+
+.kicker {
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-size: 0.72rem;
+  color: var(--muted);
+  margin: 0 0 0.55rem;
+}
+
+.heroCopy h1 {
+  margin: 0;
+  font-family: var(--font-head), serif;
+  line-height: 0.9;
+  font-size: clamp(2.5rem, 7vw, 7.2rem);
+  max-width: 9ch;
+}
+
+.heroCopy p {
+  max-width: 44ch;
+  color: var(--muted);
+}
+
+.cta {
+  margin-top: 0.6rem;
+  display: inline-flex;
+  align-items: center;
+  border-radius: 999px;
+  padding: 0.72rem 1rem;
+  background: var(--accent);
+  color: #1f2a1d;
+  font-weight: 700;
+}
+
+.heroVisual {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(150deg, #f1eadf 0%, #e6dece 100%);
+}
+
+.core {
+  position: absolute;
+  right: -110px;
+  top: -40px;
+  width: clamp(320px, 47vw, 680px);
+  height: auto;
+  opacity: 0.75;
+  animation: float 8s ease-in-out infinite;
+}
+
+.wave {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: auto;
+}
+
+.panels {
+  width: min(1360px, calc(100% - 2rem));
+  margin: -0.3rem auto 0.7rem;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.panel {
+  padding: 1rem 1.1rem;
+}
+
+.panelLabel {
+  margin: 0;
+  font-size: 0.73rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.panel h2 {
+  margin: 0.5rem 0 0;
+  font-family: var(--font-head), serif;
+  line-height: 1.02;
+  font-size: clamp(1.4rem, 3.5vw, 2.8rem);
+}
+
+.apply {
+  width: min(1360px, calc(100% - 2rem));
+  margin: 0 auto;
+}
+
+.formBox {
+  padding: 1rem;
+}
+
+.formGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.6rem;
+}
+
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  border: 0;
+}
+
+.formGrid input,
+.formBox button {
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  min-height: 44px;
+  padding: 0 0.8rem;
+  font: inherit;
+  background: #fffefc;
+}
+
+.formBox button {
+  grid-column: span 1;
+  border: 0;
+  background: var(--accent);
+  font-weight: 700;
+  color: #20311f;
+}
+
+.footer {
+  margin-top: 0.9rem;
+  width: min(1360px, calc(100% - 2rem));
+  margin-inline: auto;
+  padding: 0.9rem 1rem;
+  display: flex;
+  justify-content: space-between;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+}
+
+.back {
+  font-size: 0.86rem;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-14px) rotate(4deg);
+  }
+}
+
+@media (max-width: 920px) {
+  .heroGrid,
+  .panels,
+  .formGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .formBox button {
+    grid-column: auto;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .core {
+    animation: none;
+  }
+}

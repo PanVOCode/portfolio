@@ -1,0 +1,267 @@
+.page {
+  --bg: #0a0a0a;
+  --surface: #0f0f0f;
+  --text: #faf3e8;
+  --muted: #ccb39a;
+  --line: #4a3123;
+  --accent: #c4956a;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 90% 5%, rgba(196, 149, 106, 0.28) 0%, transparent 35%),
+    linear-gradient(160deg, #050505 0%, #0a0a0a 70%, #0f0f0f 100%);
+  color: var(--text);
+  font-family: var(--font-body), sans-serif;
+}
+
+.masthead {
+  width: min(1400px, calc(100% - 2rem));
+  margin: 0 auto;
+  min-height: 100vh;
+  display: grid;
+  grid-template-rows: auto 1fr;
+  padding: 1rem 0;
+}
+
+.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.brand {
+  margin: 0;
+  font-family: var(--font-head), serif;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  font-size: clamp(1.1rem, 2.7vw, 1.9rem);
+}
+
+.back {
+  font-size: 0.85rem;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  color: var(--muted);
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 1rem;
+  border: 1px solid var(--line);
+  border-radius: 34px;
+  padding: 1rem;
+  background: linear-gradient(145deg, #0f0f0f, #080808 78%);
+}
+
+.kicker {
+  margin: 0 0 0.45rem;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  font-size: 0.7rem;
+  color: var(--muted);
+}
+
+.copy {
+  display: grid;
+  align-content: center;
+  padding: 0.6rem 0.4rem;
+}
+
+.copy h1 {
+  margin: 0;
+  max-width: 10ch;
+  font-family: var(--font-head), serif;
+  text-transform: uppercase;
+  line-height: 0.84;
+  font-size: clamp(2.5rem, 8vw, 7rem);
+}
+
+.copy p {
+  max-width: 48ch;
+  color: var(--muted);
+}
+
+.art {
+  position: relative;
+  overflow: hidden;
+  border-radius: 26px;
+  border: 1px solid var(--line);
+  min-height: 520px;
+  background: radial-gradient(circle at 35% 22%, rgba(196, 149, 106, 0.22), transparent 42%);
+}
+
+.core {
+  position: absolute;
+  width: clamp(380px, 58vw, 840px);
+  right: -180px;
+  top: -80px;
+  opacity: 0.6;
+  animation: swirl 16s linear infinite;
+}
+
+.star {
+  position: absolute;
+  left: -40px;
+  bottom: -40px;
+  width: 340px;
+  height: 340px;
+}
+
+.star polygon {
+  fill: rgba(196, 149, 106, 0.15);
+  stroke: rgba(255, 224, 193, 0.4);
+  stroke-width: 3;
+}
+
+.products {
+  width: min(1400px, calc(100% - 2rem));
+  margin: 0 auto 1rem;
+  display: grid;
+  grid-template-columns: 1.2fr 1fr 1fr;
+  gap: 0.8rem;
+}
+
+.card {
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  padding: 1rem;
+  background: var(--surface);
+}
+
+.card p {
+  margin: 0 0 0.5rem;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+  font-size: 0.7rem;
+}
+
+.card h3 {
+  margin: 0;
+  font-family: var(--font-head), serif;
+  font-size: clamp(1.4rem, 3vw, 2.5rem);
+  line-height: 1;
+}
+
+.card span,
+.cardWide span {
+  display: block;
+  margin-top: 0.6rem;
+  color: var(--muted);
+}
+
+.cardWide {
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  padding: 1rem;
+  background: linear-gradient(145deg, #12100f, #0a0909);
+}
+
+.cardWide p {
+  margin: 0;
+  text-transform: uppercase;
+  font-size: 0.72rem;
+  letter-spacing: 0.13em;
+  color: var(--muted);
+}
+
+.cardWide h3 {
+  margin: 0.4rem 0 0;
+  font-family: var(--font-head), serif;
+  font-size: clamp(2rem, 5vw, 4rem);
+  line-height: 0.92;
+}
+
+.cardWide strong {
+  margin-top: 0.8rem;
+  display: inline-flex;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 0.34rem 0.76rem;
+  color: var(--accent);
+}
+
+.storyCta {
+  width: min(1400px, calc(100% - 2rem));
+  margin: 0 auto 1.2rem;
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 0.8rem;
+}
+
+.story,
+.cta {
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  padding: 1rem;
+  background: var(--surface);
+}
+
+.story h2,
+.cta h2 {
+  margin: 0 0 0.5rem;
+  font-family: var(--font-head), serif;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.story p,
+.cta p {
+  color: var(--muted);
+}
+
+.cta input,
+.cta button {
+  width: 100%;
+  min-height: 44px;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  background: #0a0a0a;
+  color: var(--text);
+  margin-bottom: 0.5rem;
+  padding: 0 0.8rem;
+  font: inherit;
+}
+
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  border: 0;
+}
+
+.cta button {
+  border: 0;
+  background: var(--accent);
+  color: #140f0b;
+  font-weight: 700;
+}
+
+@keyframes swirl {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (max-width: 940px) {
+  .hero,
+  .products,
+  .storyCta {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .core {
+    animation: none;
+  }
+}
